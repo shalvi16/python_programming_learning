@@ -18,4 +18,4 @@ rating = reuseable_func("Enter your rating: ", 1, 5)
 
 print(f"Age: {age}")
 print(f"Marks: {marks}")
-print(f"Age: {rating}")
+print(f"Rating: {rating}")
