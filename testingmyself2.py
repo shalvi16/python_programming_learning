@@ -17,3 +17,5 @@ names = sorted(
 
 for name in names:
     print(name)
+
+print(second_lowest)
